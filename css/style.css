@@ -1,0 +1,39 @@
+:root{color-scheme:dark;--bg:#021f08;--bg2:#042c0d;--ink:#f6f2ea;--rose:#d4a8a2;--mute:#a9b8aa;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(ellipse at 50% 0%,var(--bg2),var(--bg) 70%) fixed;color:var(--ink);font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-weight:400;overflow-x:hidden;min-height:100vh}
+#sp{position:fixed;inset:0;pointer-events:none;z-index:0}
+.s{position:absolute;border-radius:50%;background:#f3dcd2;opacity:0;animation:tw var(--d) ease-in-out infinite;animation-delay:var(--l)}
+@keyframes tw{0%,100%{opacity:0;transform:translateY(0)}50%{opacity:.7;transform:translateY(-14px)}}
+main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:56px 24px 40px}
+.hero{text-align:center}
+.cover{width:min(86vw,460px);aspect-ratio:1;margin:0 auto;display:block;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(246,242,234,.08)}
+.eyebrow{letter-spacing:.38em;text-transform:uppercase;font-size:.78rem;color:var(--rose);margin:44px 0 10px}
+h1{font-weight:300;font-size:clamp(2.6rem,9vw,4.4rem);line-height:1;letter-spacing:.01em}
+h1 em{display:block;font-family:'Pinyon Script',cursive;font-style:normal;color:var(--rose);font-size:.8em;margin-top:.1em}
+.sub{color:var(--mute);margin-top:14px;font-size:1.1rem;letter-spacing:.08em}
+.cd{display:flex;justify-content:center;gap:clamp(14px,5vw,34px);margin:40px 0 8px}
+.cd div{min-width:58px}.cd b{display:block;font-weight:300;font-size:clamp(2rem,8vw,3rem)}
+.cd span{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+.btn{display:inline-block;margin-top:30px;padding:14px 38px;border:1px solid var(--rose);color:var(--ink);text-decoration:none;letter-spacing:.28em;text-transform:uppercase;font-size:.8rem;transition:.3s}
+.btn:hover{background:var(--rose);color:var(--bg)}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}.links .btn{margin-top:0;padding:14px 28px}.btn.pri{background:var(--rose);color:var(--bg)}.btn.pri:hover{background:var(--ink);border-color:var(--ink)}
+.snd{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:4;background:rgba(2,31,8,.72);backdrop-filter:blur(6px);border:1px solid var(--rose);color:var(--ink);padding:10px 18px;font:inherit;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;cursor:pointer;transition:.3s}.snd:hover,.snd[aria-pressed=true]{background:var(--rose);color:var(--bg)}
+h2{font-weight:300;font-size:.8rem;letter-spacing:.4em;text-transform:uppercase;color:var(--rose);text-align:center;margin:96px 0 28px}
+ol{list-style:none;padding:0;border-top:1px solid rgba(246,242,234,.14)}
+li{display:flex;align-items:baseline;gap:22px;padding:24px 4px;border-bottom:1px solid rgba(246,242,234,.14);transition:.3s}
+li:hover{padding-left:14px;background:linear-gradient(90deg,rgba(212,168,162,.08),transparent)}
+li i{font-style:normal;color:var(--rose);font-size:.95rem;letter-spacing:.2em;min-width:28px}
+li h3{font-weight:400;font-size:clamp(1.4rem,5vw,1.9rem)}
+li small{display:block;font-family:'Noto Serif KR',serif;font-weight:300;color:var(--mute);font-size:.95rem;margin-top:4px;letter-spacing:.04em}
+li p{margin-top:10px;font-size:1.12rem;line-height:1.5;color:var(--ink);opacity:.72;max-width:520px}
+.about{text-align:center;color:var(--mute);font-size:1.25rem;line-height:1.7;max-width:540px;margin:0 auto}
+.about b{display:block;font-family:'Pinyon Script',cursive;font-weight:400;color:var(--rose);font-size:2rem;margin-top:18px}
+footer{text-align:center;margin-top:100px;color:var(--mute);font-size:.8rem;letter-spacing:.25em;text-transform:uppercase;line-height:2}
+footer a{color:var(--rose);text-decoration:none}
+.legal{display:none;position:fixed;inset:0;overflow:auto;background:var(--bg);z-index:5;padding:calc(48px + env(safe-area-inset-top,0px)) 24px calc(48px + env(safe-area-inset-bottom,0px))}
+.legal:target{display:block}
+.legal div{max-width:640px;margin:0 auto;color:var(--mute);font-size:1.1rem;line-height:1.65}
+.legal h1{font-size:2.2rem;color:var(--ink);margin-bottom:24px}.legal h4{font-weight:500;color:var(--ink);margin:26px 0 6px;font-size:1.15rem}
+.legal a{color:var(--rose)}.legal .back{display:inline-block;margin-bottom:30px;text-decoration:none;letter-spacing:.2em;text-transform:uppercase;font-size:.8rem}
+.legal mark{background:none;color:var(--rose)}
